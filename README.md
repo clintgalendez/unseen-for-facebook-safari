@@ -14,8 +14,8 @@ Needs macOS 13 or later and Safari 18 or later, on Apple silicon or Intel.
 
 1. Download `Unseen-for-Facebook.zip` from the [latest release](../../releases/latest), unzip it, and move the app to Applications.
 2. Open the app. macOS blocks it the first time because it is not notarized by Apple. Go to **System Settings → Privacy & Security**, scroll down, and click **Open Anyway**.
-3. In Safari, choose **Safari → Settings → Advanced** and check **Show features for web developers**.
-4. In the **Developer** tab, check **Allow unsigned extensions**.
+3. In Safari, choose **Safari → Settings → Advanced** and, at the very bottom, check **Show features for web developers**. This adds a **Developer** tab.
+4. Open the **Developer** tab and check **Allow unsigned extensions**.
 5. In the **Extensions** tab, check **Unseen for Facebook**, then allow it on facebook.com, messenger.com and fbsbx.com (Facebook's frame for encrypted chats).
 6. Reload any open Facebook tabs.
 

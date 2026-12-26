@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Unseen for Facebook",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Read Messenger chats and view stories on Facebook without sending seen or typing signals.",
   "icons": {
     "48": "images/icon-48.png",
